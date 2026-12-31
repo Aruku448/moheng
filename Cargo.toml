@@ -1,0 +1,31 @@
+[package]
+name = "moheng"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ab_glyph = "0.2"
+bytemuck = { version = "1.21", features = ["derive"] }
+fontdb = "0.22"
+pollster = "0.4"
+ratex-font = "0.1.15"
+ratex-katex-fonts = "0.1.15"
+ratex-layout = "0.1.15"
+ratex-parser = "0.1.15"
+ratex-types = "0.1.15"
+tiny-skia = "0.11"
+wgpu = "24"
+winit = "0.30"
+memmap2 = "0.9"
+unicode-segmentation = "1"
+tempfile = "3"
+libc = "0.2"
+libloading = "0.8"
+rustix = { version = "1", features = ["fs"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+blake3 = "1.8"
+pulldown-cmark = { version = "0.13", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
